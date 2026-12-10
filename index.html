@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+        }
+
+        .photo {
+            width: 130px;
+            height: 150px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            flex-shrink: 0;
+        }
+
+        .header h1 {
+            margin-bottom: 5px;
+        }
+
+        /* Two-column layout */
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 35px;
+            margin-top: 25px;
+        }
+
+        h2 {
+            font-size: 18px;
+            border-bottom: 1px solid #999;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            margin-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        ul {
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        /* Mobile layout */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .resume {
+                padding: 20px;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .columns {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="photo">
+            YOUR PHOTO
+        </div>
+
+        <div>
+            <h1>John Doe</h1>
+            <p>Professional Title / Career Field</p>
+            <p>
+                john.doe@email.com<br>
+                (123) 456-7890<br>
+                New York, NY
+            </p>
+        </div>
+
+    </header>
+
+    <!-- RESUME COLUMNS -->
+    <div class="columns">
+
+        <!-- LEFT COLUMN -->
+        <aside>
+
+            <section>
+                <h2>ABOUT ME</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. I am a motivated and
+                    hardworking individual interested in
+                    professional growth.
+                </p>
+            </section>
+
+            <section>
+                <h2>SKILLS</h2>
+                <ul>
+                    <li>Communication</li>
+                    <li>Problem Solving</li>
+                    <li>Organization</li>
+                    <li>Teamwork</li>
+                    <li>Microsoft Office</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>EDUCATION</h2>
+                <h3>University Name</h3>
+                <p>
+                    Bachelor's Degree<br>
+                    2020 - 2024
+                </p>
+            </section>
+
+        </aside>
+
+        <!-- RIGHT COLUMN -->
+        <main>
+
+            <section>
+                <h2>WORK EXPERIENCE</h2>
+
+                <h3>Job Title - Company Name</h3>
+                <p>January 2023 - Present</p>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Responsible for daily
+                    operations, assisting customers, and
+                    maintaining organized records.
+                </p>
+
+                <h3>Previous Job Title - Company Name</h3>
+                <p>June 2021 - December 2022</p>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Worked collaboratively
+                    with a team to complete projects and
+                    achieve organizational goals.
+                </p>
+            </section>
+
+            <section>
+                <h2>PROJECTS & ACHIEVEMENTS</h2>
+
+                <h3>Project Name</h3>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Developed a project
+                    demonstrating creativity and
+                    problem-solving skills.
+                </p>
+            </section>
+
+            <section>
+                <h2>REFERENCES</h2>
+                <p>Available upon request.</p>
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
